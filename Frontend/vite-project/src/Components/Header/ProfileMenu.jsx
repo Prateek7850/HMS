@@ -16,7 +16,7 @@ function ProfileMenu() {
       <Menu.Target>
         <div className='flex items-center gap-3s cursor-pointer'>
             <span className='font-medium text-lg text-neutral-800'>{user.name}</span>
-          <Avatar variant="filled" src="vite.svg" size="lg"alt="it's me" />
+          <Avatar variant="filled" src="/vite.svg" size="lg"alt="it's me" />
         </div>
       </Menu.Target>
 

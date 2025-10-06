@@ -35,9 +35,11 @@ const Login = () => {
           console.log("data",data)
           console.log(jwtDecode(data))
           successNotification("Logged in successfully")
+          const user = jwtDecode(data)
+          navigate(`${user.role.toLowerCaser()}/dashboard`)
          dispatch(setJwt(data))
          dispatch(setUser(jwtDecode(data)))
-         // navigate("/dashboard")
+      
          })
          .catch((error)=>{        
         errorNotification(error.response.data.errorMessage)
